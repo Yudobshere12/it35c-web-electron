@@ -8,7 +8,7 @@ import {
 IonToolbar 
 } from '@ionic/react';
 
-const page1: React.FC = () => {
+const about: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
@@ -16,7 +16,7 @@ const page1: React.FC = () => {
           <IonButtons slot='start'>
             <IonMenuButton></IonMenuButton>
           </IonButtons>
-          <IonTitle>page1</IonTitle>
+          <IonTitle>About</IonTitle>
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
@@ -25,4 +25,4 @@ const page1: React.FC = () => {
   );
 };
 
-export default page1;
+export default about;
