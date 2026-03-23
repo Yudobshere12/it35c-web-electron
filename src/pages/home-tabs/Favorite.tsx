@@ -8,7 +8,7 @@ import {
       IonTitle, IonToolbar 
 } from '@ionic/react';
 
-const Favorate: React.FC = () => {
+const Favorite: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
@@ -20,9 +20,19 @@ const Favorate: React.FC = () => {
         </IonToolbar>
       </IonHeader>
       <IonContent fullscreen>
+      <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            height: '100%',
+          }}
+        >
+          Favorites
+        </div>
       </IonContent>
     </IonPage>
   );
 };
 
-export default Favorate;
+export default Favorite;
